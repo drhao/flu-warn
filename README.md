@@ -8,6 +8,7 @@
 
 - [本週預警](https://drhao.github.io/flu-warn/index.html)：每週的全國流感流行機率、狀態與判定規則。
 - [回測結果](https://drhao.github.io/flu-warn/backtest.html)：把同一套規則放回過去的資料，與固定 11%、MEM、成長率法比較。
+- [方法說明](https://drhao.github.io/flu-warn/methods.html)：資料、指標、模型、宣布規則、回測方式與已知的限制。
 - `weekly_status.csv`：逐週的機率與狀態。
 
 ## 規則
